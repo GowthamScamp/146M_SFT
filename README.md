@@ -2,6 +2,10 @@
 
 A 146M-parameter GPT-style language model, trained from scratch.
 
+# Hugging Face Model path 
+
+HF link : https://huggingface.co/Gowtham2962S/146M_Model/blob/main/README.md
+
 ## Model
 
 - 17 transformer blocks, 12 attention heads, 4 KV heads (grouped-query attention), 768 embedding dim
